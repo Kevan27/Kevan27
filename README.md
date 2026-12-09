@@ -1,21 +1,26 @@
-### Hi there 👋
+# Hi, I'm Kevan Hingarajiya 👋
 
-- 🔭 I’m currently working on Web Development.
-- 🌱 I’m currently learning Machine Learning.
-<!--
-**Kevan27/Kevan27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | Node.js | NestJS | React.js | TypeScript
 
-Here are some ideas to get you started:
+I'm a Full-Stack Developer with 3+ years of experience building scalable SaaS applications, AI-powered platforms, and real-time web applications.
 
+### 💻 Technical Expertise
+- **Backend:** Node.js, Express.js, NestJS, REST APIs
+- **Frontend:** React.js, TypeScript, Redux
+- **Database:** PostgreSQL, MySQL, TypeORM
+- **Architecture:** Multi-Tenant SaaS, RBAC, Microservices
+- **Real-Time:** WebSockets, Socket.IO
+- **Tools:** Git, GitHub, Docker, Postman
+- **AI Development:** Cursor, Claude, ChatGPT, AI API Integration
 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Building
+- Real-Time Incident Monitoring & Alerting Platform
+- Multi-Tenant SaaS Subscription Management
+- AI-Powered Interview & Assessment Platform
+- Website Accessibility Audit Platform
 
-![Kevan27's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kevan27&show_icons=true)
+### 🎯 Areas of Interest
+Backend Engineering | System Design | Scalable Applications | AI Integration | Database Optimization
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kevan27&layout=compact)](https://github.com/Kevan27/github-readme-stats)
+### 🤝 Let's Connect
+[LinkedIn](https://www.linkedin.com/in/kevan-hingarajiya/) | [Email](kevanh.work@gmail.com)
